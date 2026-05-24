@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Search App</title>
+  </head>
+  <body>
+    <main class="page">
+      <form class="search-form">
+        <input
+          class="search-input"
+          type="text"
+          name="searchQuery"
+          placeholder="Search images..."
+          autocomplete="off"
+        />
+        <button class="search-button" type="submit">Search</button>
+      </form>
+
+      <p class="loader form-loader is-hidden">Loading images, please wait...</p>
+
+      <ul class="gallery"></ul>
+
+      <div class="load-more-wrapper">
+        <button class="load-more-button is-hidden" type="button">
+          Load more
+        </button>
+        <p class="loader load-more-loader is-hidden">
+          Loading images, please wait...
+        </p>
+        <p class="end-message is-hidden">
+          We're sorry, but you've reached the end of search results
+        </p>
+      </div>
+    </main>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>
